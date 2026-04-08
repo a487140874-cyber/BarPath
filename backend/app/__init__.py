@@ -1,0 +1,1 @@
+"""BarPath MVP backend package."""

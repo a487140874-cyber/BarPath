@@ -1,0 +1,1 @@
+"""BarPath backend root package."""
